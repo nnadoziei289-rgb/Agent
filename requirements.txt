@@ -1,0 +1,8 @@
+streamlit
+yfinance
+pandas>=2.2
+numpy
+scipy
+statsmodels
+requests
+anthropic
